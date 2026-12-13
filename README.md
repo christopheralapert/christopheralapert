@@ -45,7 +45,7 @@ I build full-stack web apps and compete in cybersecurity CTFs.
 
 ### 🌱 Beyond code
 
-Chair of the VOCO Student Council Board · Erasmus+ training in Vilnius · small craft captain's licence · hiking and travelling (10 countries in the last year).
+Chair of the VOCO Student Council Board · Erasmus+ training in Vilnius · small craft captain's licence · hiking.
 
 ---
 
