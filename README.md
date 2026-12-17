@@ -26,7 +26,7 @@ I build full-stack web apps and compete in cybersecurity CTFs.
 - 🇪🇺 **ECSC 2026** – Team Estonia, European Cybersecurity Challenge (Bochum)
 - 🥇 **Küberkotka Lend 2026** – 4th place (age 16–19)
 - 🇸🇪 **Säkerhets-SM 2026** – finalist, Stockholm
-- 🏁 **KüberNaaskel 2025** – finalist
+- 🏁 **KüberNaaskel 2026** – finalist
 
 ### 🧰 Tech I use
 
